@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
-  "diesel": 1840.1,
-  "dieselDiff": -0.06,
-  "gasoline": 1852.69,
-  "gasolineDiff": 0.01,
+  "diesel": 1840.32,
+  "dieselDiff": 0.16,
+  "gasoline": 1852.55,
+  "gasolineDiff": -0.13,
   "source": "한국석유공사 오피넷 전국 주유소 평균가격",
-  "updated": "2026-12-07 01:24"
+  "updated": "2026-12-07 17:21"
 }
